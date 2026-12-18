@@ -6,6 +6,16 @@
 
 ![SeekMenu Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Custom Search Matrix | 2. Add Custom %s Engines & Query |
+| :---: | :---: |
+| ![1. Custom Search Matrix](docs/01-overview.png)<br>_Starter multi-engine search chips right inside the toolbar popup._ | ![2. Add Custom %s Engines & Query](docs/02-action.png)<br>_Add MDN, GitHub, ArXiv, or docs engines with %s substitution._ |
+
+| 3. Site Search & Multi-Launch | 4. Manage Engines & Reset |
+| :---: | :---: |
+| ![3. Site Search & Multi-Launch](docs/03-controls.png)<br>_Trigger site:domain searches or launch multiple engines together._ | ![4. Manage Engines & Reset](docs/04-result.png)<br>_Remove custom chips cleanly or restore starter engine presets._ |
+
 ## Overview
 Highlight text and right-click to search Reddit, YouTube, Wikipedia, GitHub, Maps, Amazon, or custom engines. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -51,6 +61,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
